@@ -1,132 +1,132 @@
 <div align="center">
 
-<img src="assets/icon.png" width="104" alt="VibePulse ikonu" />
+<img src="assets/icon.png" width="104" alt="VibePulse icon" />
 
 # VibePulse
 
-**Windows için yerel performans paneli.**
-Proje klasörünüzü seçin; statik kod kurallarını çalıştırın, uygun derleme çıktısı varsa Lighthouse lab ölçümü ekleyin ve raporunuzu PDF veya Markdown olarak alın.
+**A local performance dashboard for Windows.**
+Pick a project folder, run static code rules, add a Lighthouse lab measurement when build output is available, and export a clear PDF or Markdown report.
 
-[![Son sürüm](https://img.shields.io/github/v/release/berkecanx67-cpu/vibepulse-releases?label=s%C3%BCr%C3%BCm&color=7c6cff)](https://github.com/berkecanx67-cpu/vibepulse-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-56e0c4)](#sistem-gereksinimleri)
-[![Web](https://img.shields.io/badge/web-aivibepulse.online-ff8fc7)](https://aivibepulse.online)
+[![Latest release](https://img.shields.io/github/v/release/berkecanx67-cpu/vibepulse-releases?label=version&color=7c6cff)](https://github.com/berkecanx67-cpu/vibepulse-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-56e0c4)](#system-requirements)
+[![Website](https://img.shields.io/badge/web-aivibepulse.online-ff8fc7)](https://aivibepulse.online)
 
-[İndir](#indirme) · [Özellikler](#öne-çıkan-özellikler) · [Fiyatlandırma](#fiyatlandırma) · [Sık sorulanlar](#sık-sorulan-sorular) · [İletişim](#destek-ve-iletişim)
+[Download](#download) · [Features](#highlights) · [Pricing](#pricing) · [FAQ](#frequently-asked-questions) · [Contact](#support-and-contact)
 
 </div>
 
 ---
 
-## VibePulse nedir?
+## What is VibePulse?
 
-VibePulse, Windows 10/11 üzerinde çalışan bir masaüstü performans aracıdır. Bilgisayarınızdaki proje klasörlerini statik olarak analiz eder; uygun bir derleme çıktısı ve kurulu Chrome, Edge veya Brave varsa gerçek bir Lighthouse lab ölçümü ekler. Sonuçları anlaşılır bulgulara, trend karşılaştırmalarına ve dışa aktarılabilir raporlara dönüştürür.
+VibePulse is a desktop performance tool for Windows 10 and Windows 11. It analyzes project folders on your computer with static code rules and, when serveable build output and an installed Chrome, Edge, or Brave browser are available, adds a real Lighthouse lab measurement. It turns the results into actionable findings, trend comparisons, and exportable reports.
 
-- **Yerel öncelikli:** Proje dosyalarınız, kaynak kodunuz ve rapor içeriğiniz cihazınızdan dışarı gönderilmez.
-- **Dürüst ölçüm:** Ölçüm yapılamıyorsa skor uydurulmaz; bulgular yalnızca statik analize dayanır.
-- **Türkçe ve İngilizce:** Arayüz, hata mesajları, bildirimler ve raporlar seçtiğiniz dili izler.
+- **Local-first:** Your project files, source code, and report content stay on your computer.
+- **Honest measurement:** If measurement is not possible, VibePulse does not invent a score; findings are based on static analysis only and the report says so.
+- **Turkish & English:** The interface, error messages, notifications, and reports follow your selected language.
 
-## İndirme
+## Download
 
-En güncel sürümü **[Releases](https://github.com/berkecanx67-cpu/vibepulse-releases/releases/latest)** sayfasından indirebilirsiniz.
+Get the latest version from the **[Releases](https://github.com/berkecanx67-cpu/vibepulse-releases/releases/latest)** page.
 
-| Dosya | Açıklama |
+| File | Description |
 | --- | --- |
-| `VibePulse-Setup-<sürüm>.exe` | Önerilen kurulum. Başlat menüsü ve masaüstü kısayolu oluşturur. |
-| `VibePulse-Portable-<sürüm>.exe` | Kurulum gerektirmeyen taşınabilir sürüm. |
-| `VibePulse-Setup-<sürüm>.exe.blockmap` | Otomatik güncellemeler için fark dosyası. |
-| `latest.yml` | Uygulamanın otomatik güncelleme denetiminde kullandığı sürüm bildirimi. |
-| `SHA256SUMS.txt` | İndirilen dosyaların SHA-256 doğrulama özetleri. |
+| `VibePulse-Setup-<version>.exe` | Recommended installer. Creates Start menu and desktop shortcuts. |
+| `VibePulse-Portable-<version>.exe` | Portable version that does not require installation. |
+| `VibePulse-Setup-<version>.exe.blockmap` | Differential update data for automatic updates. |
+| `latest.yml` | Release metadata used by the app's auto-update check. |
+| `SHA256SUMS.txt` | SHA-256 checksums for the release files. |
 
 > [!NOTE]
-> Bu sürümler **imzasızdır**. Windows SmartScreen ilk çalıştırmada “Bilinmeyen yayıncı” uyarısı gösterebilir; “Daha fazla bilgi” → “Yine de çalıştır” ile devam edebilirsiniz. Dosya bütünlüğünü `SHA256SUMS.txt` ile doğrulayabilirsiniz.
+> These builds are **unsigned**. Windows SmartScreen may show an “Unknown publisher” warning on first launch; choose “More info” → “Run anyway” to continue. You can verify file integrity with `SHA256SUMS.txt`.
 
-### Kurulum notları
+### Installation notes
 
-1. Setup dosyasını çalıştırın; kurulum yönetici izni istemeden (kullanıcı başına) tamamlanır.
-2. İlk açılışta “Yenilikler” penceresi bir kez gösterilir; **Başla** ile kapatabilirsiniz.
-3. Deneme taramasıyla başlayın veya elinizdeki `VP-XXXX-XXXX-XXXX-XXXX` lisans anahtarını **Abonelik** ekranından etkinleştirin.
-4. Ayarlar → **Yasal ve Hakkında** bölümünden güncellemeleri denetleyebilirsiniz.
+1. Run the Setup file; installation completes per-user without requiring administrator rights.
+2. On first launch, the “What's new” window appears once; close it with **Get started**.
+3. Start with a trial scan or activate your `VP-XXXX-XXXX-XXXX-XXXX` license key from the **Subscription** screen.
+4. You can check for updates from Settings → **Legal & About**.
 
-## Öne çıkan özellikler
+## Highlights
 
-- **15 statik kod kuralı:** Bağımlılıklar, görseller, render engelleyen kaynaklar, fontlar, DOM boyutu, CSS/JS ağırlığı ve daha fazlası; derleme veya tarayıcı olmadan da çalışır.
-- **Yerel Lighthouse lab ölçümü:** Derleme çıktısı 127.0.0.1 üzerinde geçici olarak sunulur ve kurulu Chrome, Edge veya Brave headless olarak çalıştırılır.
-- **Uygulanabilir bulgular:** Her bulgu ilgili dosya veya paketi, önem derecesini, açıklamasını ve önerilen sonraki adımı gösterir.
-- **Raporlar sizin kalır:** Tarama geçmişi, trend grafikleri, regresyon uyarıları; **PDF** ve **Markdown** dışa aktarma doğrudan rapor klasörünüze kaydedilir.
-- **Dashboard:** Kayıtlı projeler, tarama sayısı, son lab skorları ve son raporlar tek ekranda.
-- **Erişilebilirlik:** Klavye ile gezinme (`Ctrl+K`, `Ctrl+,`, `Ctrl+1…5`), odak yönetimi, `Esc` ile kapatma ve yüksek karşıtlık desteği.
-- **Güvenlik:** Üretimde CSP, oturum izinlerinin reddi, kaynağı doğrulanmış IPC, ASAR bütünlük doğrulaması ve Electron fuse’ları etkindir.
-- **Otomatik güncelleme:** Uygulama GitHub Releases kanalını denetler, indirir ve “Yeniden başlat ve kur” ile güncellemeyi uygular.
+- **15 static code rules:** Dependencies, assets, render-blocking resources, images, fonts, DOM size, CSS/JS weight, and more — works without a build or browser.
+- **Local Lighthouse lab measurement:** Build output is served temporarily on 127.0.0.1 and your installed Chrome, Edge, or Brave runs headlessly.
+- **Actionable findings:** Each finding points to the relevant file or package, with severity, an explanation, and a suggested next step.
+- **Reports stay yours:** Scan history, trend charts, and regression alerts; **PDF** and **Markdown** exports are saved directly to your reports folder.
+- **Dashboard:** Saved projects, scan count, latest lab scores, and recent reports in one place.
+- **Accessibility:** Keyboard navigation (`Ctrl+K`, `Ctrl+,`, `Ctrl+1…5`), focus management, `Esc` to close dialogs, and high-contrast support.
+- **Security:** In production, CSP, denied session permissions, origin-checked IPC, ASAR integrity validation, and Electron fuses are enabled.
+- **Automatic updates:** The app checks the GitHub Releases channel, downloads updates, and installs them with “Restart and install”.
 
-## Fiyatlandırma
+## Pricing
 
-Aynı analiz motoru iki planda da mevcut. Cihaz başına **bir ücretsiz deneme taraması** vardır.
+Both plans include the same analysis engine. There is **one free trial scan per device**.
 
-| Plan | Aylık | Yıllık | Aylık tarama hakkı | Cihaz |
+| Plan | Monthly | Yearly | Scans per month | Devices |
 | --- | ---: | ---: | ---: | ---: |
-| **Plus** | 15 USD | 150 USD | 20 | 2 |
-| **Pro** | 30 USD | 300 USD | 500 | 3 |
+| **Plus** | $15 USD | $150 USD | 20 | 2 |
+| **Pro** | $30 USD | $300 USD | 500 | 3 |
 
-- Ödemeler **Paddle** (merchant of record) tarafından güvenli ödeme sayfası üzerinden işlenir; kart bilgileriniz VibePulse tarafından görülmez ve saklanmaz.
-- Fiyatlar ABD dolarıdır; vergiler ve varsa döviz dönüşümü Paddle ödeme sayfasında gösterilir.
-- Abonelikler, iptal edilene kadar otomatik yenilenir; iptal ve iade koşulları için [İade Politikası](https://aivibepulse.online/refund) sayfasına bakabilirsiniz.
-- Güncel fiyat ve plan karşılaştırması: **[aivibepulse.online/pricing](https://aivibepulse.online/pricing)**
+- Payments are processed securely by **Paddle** (merchant of record); VibePulse never sees or stores your card details.
+- Prices are in US dollars. Taxes and any currency conversion are shown on the Paddle checkout page.
+- Subscriptions renew automatically until cancelled. See the [Refund Policy](https://aivibepulse.online/refund) for cancellation and refund terms.
+- Current plans and comparison: **[aivibepulse.online/pricing](https://aivibepulse.online/pricing)**
 
-## Sistem gereksinimleri
+## System requirements
 
-- Windows 10 veya Windows 11 (x64)
-- Lighthouse lab ölçümü için kurulu **Chrome, Edge veya Brave** (statik analiz için zorunlu değildir)
-- Lisans etkinleştirme, abonelik doğrulama ve satın alma için internet bağlantısı
+- Windows 10 or Windows 11 (x64)
+- An installed **Chrome, Edge, or Brave** browser for Lighthouse lab measurement (not required for static analysis)
+- An internet connection for license activation, subscription verification, and purchasing
 
-## Sık sorulan sorular
+## Frequently asked questions
 
 <details>
-<summary><strong>VibePulse kaynak kodu nerede?</strong></summary>
-<p>Bu depo yalnızca yayınlanan sürümleri ve indirme dosyalarını barındırır. Kaynak kod ayrı ve özeldir.</p>
+<summary><strong>Where is the VibePulse source code?</strong></summary>
+<p>This repository hosts published releases and download files only. The source code is maintained separately and is private.</p>
 </details>
 
 <details>
-<summary><strong>Skorlar neden bazen boş görünüyor?</strong></summary>
-<p>Lighthouse lab ölçümü için sunulabilir bir derleme çıktısı ve kurulu bir Chromium tabanlı tarayıcı gerekir. Bunlar yoksa VibePulse skor uydurmaz; yalnızca statik bulguları gösterir ve durumu açıkça belirtir.</p>
+<summary><strong>Why is the score sometimes empty?</strong></summary>
+<p>Lighthouse lab measurement requires serveable build output and an installed Chromium-based browser. Without them, VibePulse does not invent a score; it shows only static findings and states why measurement was skipped.</p>
 </details>
 
 <details>
-<summary><strong>Proje dosyalarım yükleniyor mu?</strong></summary>
-<p>Hayır. Tarama tamamen bilgisayarınızda çalışır; kaynak kodunuz ve rapor içeriğiniz lisans sunucusuna veya başka bir sunucuya gönderilmez. Yalnızca lisans, cihaz, deneme ve kota doğrulaması için sınırlı veriler lisans sunucusuna iletilir.</p>
+<summary><strong>Are my project files uploaded?</strong></summary>
+<p>No. Scanning runs entirely on your computer; your source code and report content are not sent to the license server or any other server. Only limited data is sent to the license server for license, device, trial, and quota verification.</p>
 </details>
 
 <details>
-<summary><strong>Deneme taraması nasıl çalışır?</strong></summary>
-<p>Cihaz başına bir kez ücretsiz tarama yapabilirsiniz. Deneme hakkı cihazınıza bağlı olarak lisans sunucusunda kaydedilir; uygulama verilerini sıfırlamak veya yeniden kurmak deneme hakkını yenilemez.</p>
+<summary><strong>How does the trial scan work?</strong></summary>
+<p>You can run one free scan per device. The trial allowance is recorded on the license server and bound to your device, so resetting app data or reinstalling does not renew it.</p>
 </details>
 
 <details>
-<summary><strong>Aboneliği nasıl iptal ederim?</strong></summary>
-<p>Paddle makbuz e-postanızdaki bağlantıyı veya Paddle müşteri portalını kullanabilir ya da <a href="mailto:Berkecanx67@gmail.com">Berkecanx67@gmail.com</a> adresine yazabilirsiniz. İptal, sonraki yenileme ücretlerini durdurur; mevcut dönem sonuna kadar erişim devam eder.</p>
+<summary><strong>How do I cancel my subscription?</strong></summary>
+<p>Use the link in your Paddle receipt email, the Paddle customer portal, or email <a href="mailto:Berkecanx67@gmail.com">Berkecanx67@gmail.com</a>. Cancellation stops future renewal charges; access continues until the end of the current paid period.</p>
 </details>
 
 <details>
-<summary><strong>Otomatik güncellemeler nasıl doğrulanır?</strong></summary>
-<p>Güncelleme bildirimi ve bütünlük doğrulaması <code>latest.yml</code> içindeki SHA-512 özetiyle yapılır. Bu sürümler imzasız olduğu için yayıncı imzası doğrulanmaz.</p>
+<summary><strong>How are automatic updates verified?</strong></summary>
+<p>Update metadata and integrity verification use the SHA-512 digest in <code>latest.yml</code>. Because these builds are unsigned, the publisher signature is not verified.</p>
 </details>
 
-## Yasal ve gizlilik
+## Legal and privacy
 
-VibePulse bağımsız bir masaüstü aracıdır; herhangi bir üçüncü taraf hizmetin resmi ürünü değildir.
+VibePulse is an independent desktop tool and is not the official product of any third-party service.
 
-- [Kullanım Şartları](https://aivibepulse.online/terms)
-- [Gizlilik Politikası](https://aivibepulse.online/privacy)
-- [İade Politikası](https://aivibepulse.online/refund)
-- [Web sitesi](https://aivibepulse.online)
+- [Terms of Service](https://aivibepulse.online/terms)
+- [Privacy Policy](https://aivibepulse.online/privacy)
+- [Refund Policy](https://aivibepulse.online/refund)
+- [Website](https://aivibepulse.online)
 
-## Destek ve iletişim
+## Support and contact
 
-- Web: **[aivibepulse.online](https://aivibepulse.online)**
-- E-posta: **[Berkecanx67@gmail.com](mailto:Berkecanx67@gmail.com)**
-- Sürüm notları: **[Releases](https://github.com/berkecanx67-cpu/vibepulse-releases/releases)**
-- Lisans ve fatura soruları: Paddle makbuzunuzdaki destek bağlantısı veya yukarıdaki e-posta adresi
+- Website: **[aivibepulse.online](https://aivibepulse.online)**
+- Email: **[Berkecanx67@gmail.com](mailto:Berkecanx67@gmail.com)**
+- Release notes: **[Releases](https://github.com/berkecanx67-cpu/vibepulse-releases/releases)**
+- License and invoice questions: use the support link in your Paddle receipt or the email above.
 
-Hata bildirirken VibePulse sürümünü, Windows sürümünüzü ve hata mesajını eklemeniz süreci hızlandırır.
+When reporting a bug, please include your VibePulse version, Windows version, and the error message to help us resolve it faster.
 
 <div align="center">
 
